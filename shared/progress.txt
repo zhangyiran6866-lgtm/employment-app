@@ -1,0 +1,9 @@
+﻿=== 项目初始化 ===
+时间: 项目框架搭建完成
+状态: 等待启动 CTO Agent
+
+待执行:
+1. 安装 Claude Code: npm install -g @anthropic-ai/claude-code
+2. 进入项目目录: cd D:\A-code\employment-app
+3. 启动 CTO Agent（见 README-AGENTS.md）
+

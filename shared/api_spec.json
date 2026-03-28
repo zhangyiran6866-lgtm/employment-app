@@ -1,0 +1,6 @@
+﻿{
+  "_comment": "此文件由 Product Agent 初始化，前端/后端 Agent 只读",
+  "_status": "待产品Agent初始化",
+  "baseUrl": "http://localhost:3000/api/v1",
+  "_instructions": "Product Agent: 删除此注释字段，填入真实接口规范"
+}
